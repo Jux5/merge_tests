@@ -9,12 +9,27 @@ Those could be you and you collegues in you project, please try to merge on feat
 
 
 1. merge those two branches
+    take a look at both, use "git log" on both branches to see commits
+    try so solve the mege conflict
 2. create a pytests
+    you are given empty functions ( no need to solve them) implement pytests
+
 3. merge the features and pytests together into one.
+    BIGGEST part, combine everything and see if the tests work
 
 
 This is really common, working on different branches and then combining them together.
 
 
-P.S.
-This readme is as a guide the same for all branches
+P.S. Virtual envioremnt
+mkdir tut_merging
+cd tut_merging
+
+python3 -m venv venv
+source venv/bin/activate
+pip install pytest
+
+git clone https://github.com/Jux5/merge_tests.git
+
+cd merge_tests
+
