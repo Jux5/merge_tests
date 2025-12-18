@@ -2,15 +2,20 @@
 def addition(a,b):
     """
     This function will add a and b
+
+    Args:
+    a , number like object
+    b , number like object
     """
-    # needs to be implemented
-    pass
+    return a+b
 
 
 def division(a,b):
     """
     This funtion will divide a/b and catches division by zero
+    it will return False if b is 0
     """
-    # needs to be done
-    pass
+    if b == 0:
+        return False
+    return a/b
 
