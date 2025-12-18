@@ -1,0 +1,20 @@
+Hi,
+
+This repo consists of two exercises.
+
+There is a branch called "pytests" in which you can create your own pytests.
+
+There are also two branches called feature_1 and feature_2,
+Those could be you and you collegues in you project, please try to merge on feature branch into another.
+
+
+1. merge those two branches
+2. create a pytests
+3. merge the features and pytests together into one.
+
+
+This is really common, working on different branches and then combining them together.
+
+
+P.S.
+This readme is as a guide the same for all branches
